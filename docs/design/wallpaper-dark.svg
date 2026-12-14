@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1580 870" role="img" aria-labelledby="title"><title id="title">System Market v0.10 · dark wallpaper</title>
+<defs><linearGradient id="ambient" x2="100%" y2="100%"><stop stop-color="#09111D"/><stop offset="1" stop-color="#112236"/></linearGradient></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei UI","Segoe UI",sans-serif}.mono{font-family:Consolas,"Liberation Mono",monospace;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1580" height="870" rx="0" fill="url(#ambient)"/>
+<text x="335" y="103" fill="#EDF6FA" font-size="26" font-weight="750" text-anchor="start">SYSTEM MARKET</text>
+<text x="335" y="128" fill="#A8BFD2" font-size="14" font-weight="500" text-anchor="start">本机资源行情  /  桌面看板</text>
+<rect x="1379" y="88" width="156" height="30" rx="7" fill="#19384D" stroke="#263D50"/>
+<circle cx="1394" cy="103" r="3.5" fill="#56D7A6"/>
+<text x="1405" y="108" fill="#68D6EF" font-size="12" font-weight="560" text-anchor="start">实时采样  17:03:49</text>
+<rect x="335" y="139" width="291" height="111" rx="8" fill="#101E2D" stroke="#263D50"/>
+<text x="348" y="160" fill="#68D6EF" font-size="13" font-weight="620" text-anchor="start">CPU · 整机</text>
+<text x="348" y="188" fill="#EDF6FA" font-size="25" font-weight="750" text-anchor="start" class="mono">8.4%</text>
+<text x="348" y="209" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start">整机忙碌时间</text>
+<path d="M351.5 230.6 L357.3 231.5 L363.1 233.1 L369.0 231.4 L374.8 229.5 L380.6 231.9 L386.4 235.6 L392.2 235.4 L398.1 232.7 L403.9 232.6 L409.7 234.5 L415.5 233.3 L421.4 221.6 L427.2 221.2 L433.0 232.6 L438.8 234.3 L444.6 232.7 L450.5 232.4 L456.3 235.1 L462.1 236.1 L467.9 232.7 L473.8 229.8 L479.6 231.1 L485.4 233.0 L491.2 231.6 L497.0 230.3 L502.9 232.9 L508.7 236.3 L514.5 235.4 L520.3 224.2 L526.2 232.1 L532.0 225.7 L537.8 232.5 L543.6 229.3 L549.4 229.7 L555.3 233.5 L561.1 235.1 L566.9 233.2 L572.7 232.6 L578.6 235.0 L584.4 235.3 L590.2 231.7 L596.0 221.1 L601.8 231.1 L607.7 233.3" fill="none" stroke="#68D6EF" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="638" y="139" width="291" height="111" rx="8" fill="#101E2D" stroke="#263D50"/>
+<text x="651" y="160" fill="#68D6EF" font-size="13" font-weight="620" text-anchor="start">RAM · 物理内存</text>
+<text x="651" y="188" fill="#EDF6FA" font-size="25" font-weight="750" text-anchor="start" class="mono">47.2%</text>
+<text x="651" y="209" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start">已用 29.9 / 63.4 GiB</text>
+<path d="M654.5 230.9 L660.3 230.6 L666.1 230.5 L672.0 230.7 L677.8 231.0 L683.6 231.1 L689.4 230.9 L695.2 230.6 L701.1 230.4 L706.9 230.4 L712.7 230.7 L718.5 231.0 L724.4 231.0 L730.2 230.7 L736.0 230.4 L741.8 230.3 L747.6 230.4 L753.5 230.7 L759.3 230.9 L765.1 230.8 L770.9 230.5 L776.8 224.9 L782.6 224.9 L788.4 225.1 L794.2 225.4 L800.0 225.5 L805.9 225.2 L811.7 224.9 L817.5 224.7 L823.3 224.8 L829.2 225.1 L835.0 225.3 L840.8 225.3 L846.6 225.0 L852.4 224.7 L858.3 224.6 L864.1 224.8 L869.9 225.1 L875.7 225.2 L881.6 225.1 L887.4 224.7 L893.2 224.5 L899.0 224.5 L904.8 224.8 L910.7 225.1" fill="none" stroke="#68D6EF" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="941" y="139" width="291" height="111" rx="8" fill="#101E2D" stroke="#263D50"/>
+<text x="954" y="160" fill="#68D6EF" font-size="13" font-weight="620" text-anchor="start">DISK · 磁盘</text>
+<text x="954" y="188" fill="#EDF6FA" font-size="25" font-weight="750" text-anchor="start" class="mono">2.13 MiB/s</text>
+<text x="954" y="209" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start">读 1.70 MiB/s  ·  写 440 KiB/s</text>
+<path d="M957.5 232.9 L963.3 231.7 L969.1 231.4 L975.0 232.3 L980.8 233.7 L986.6 234.5 L992.4 234.2 L998.2 232.9 L1004.1 231.7 L1009.9 231.4 L1015.7 232.3 L1021.5 233.7 L1027.4 234.5 L1033.2 234.2 L1039.0 232.9 L1044.8 231.6 L1050.6 231.4 L1056.5 232.3 L1062.3 233.7 L1068.1 234.5 L1073.9 234.1 L1079.8 232.9 L1085.6 231.6 L1091.4 231.4 L1097.2 232.3 L1103.0 233.7 L1108.9 234.5 L1114.7 234.1 L1120.5 232.8 L1126.3 231.6 L1132.2 231.4 L1138.0 232.4 L1143.8 229.1 L1149.6 229.9 L1155.4 234.1 L1161.3 232.8 L1167.1 231.6 L1172.9 231.4 L1178.7 232.4 L1184.6 229.2 L1190.4 234.5 L1196.2 234.1 L1202.0 232.8 L1207.8 231.6 L1213.7 231.4" fill="none" stroke="#68D6EF" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1244" y="139" width="291" height="111" rx="8" fill="#101E2D" stroke="#263D50"/>
+<text x="1257" y="160" fill="#68D6EF" font-size="13" font-weight="620" text-anchor="start">NET · 网络</text>
+<text x="1257" y="188" fill="#EDF6FA" font-size="25" font-weight="750" text-anchor="start" class="mono">143.6 KiB/s</text>
+<text x="1257" y="209" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start">收 24.0 KiB/s  ·  发 119.6 KiB/s</text>
+<path d="M1260.5 233.9 L1266.3 227.8 L1272.1 231.0 L1278.0 225.0 L1283.8 228.2 L1289.6 231.4 L1295.4 225.4 L1301.2 228.6 L1307.1 231.7 L1312.9 225.7 L1318.7 228.9 L1324.5 232.1 L1330.4 226.1 L1336.2 229.3 L1342.0 232.4 L1347.8 226.4 L1353.6 229.6 L1359.5 232.8 L1365.3 226.8 L1371.1 230.0 L1376.9 233.2 L1382.8 227.1 L1388.6 230.3 L1394.4 233.5 L1400.2 227.5 L1406.0 230.7 L1411.9 233.9 L1417.7 227.8 L1423.5 231.0 L1429.3 225.0 L1435.2 228.2 L1441.0 231.4 L1446.8 225.4 L1452.6 228.6 L1458.4 231.7 L1464.3 225.7 L1470.1 228.9 L1475.9 232.1 L1481.7 226.1 L1487.6 229.3 L1493.4 232.4 L1499.2 226.4 L1505.0 229.6 L1510.8 232.8 L1516.7 226.8" fill="none" stroke="#68D6EF" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="335" y="267" width="768" height="344" rx="8" fill="#101E2D" stroke="#263D50"/>
+<text x="350" y="293" fill="#EDF6FA" font-size="14" font-weight="680" text-anchor="start">CPU  /  5 秒</text>
+<text x="464" y="293" fill="#A8BFD2" font-size="12" font-weight="500" text-anchor="start" class="mono">O 7.9%   H 14.7%   L 3.8%   C 8.4%   Δ +0.5 pp</text>
+<path d="M360 326.0h674" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1042" y="330.0" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start" class="mono">50%</text>
+<path d="M360 386.0h674" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1042" y="390.0" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start" class="mono">37.5%</text>
+<path d="M360 446.0h674" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1042" y="450.0" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start" class="mono">25%</text>
+<path d="M360 506.0h674" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1042" y="510.0" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start" class="mono">12.5%</text>
+<path d="M360 566.0h674" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1042" y="570.0" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start" class="mono">0%</text>
+<path d="M360.0 326v240" fill="none" stroke="#263D50" stroke-width="1" />
+<path d="M494.8 326v240" fill="none" stroke="#263D50" stroke-width="1" />
+<path d="M629.6 326v240" fill="none" stroke="#263D50" stroke-width="1" />
+<path d="M764.4 326v240" fill="none" stroke="#263D50" stroke-width="1" />
+<path d="M899.2 326v240" fill="none" stroke="#263D50" stroke-width="1" />
+<path d="M1034.0 326v240" fill="none" stroke="#263D50" stroke-width="1" />
+<path d="M374.0 532.4V542.0" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="369.0416666666667" y="542.0" width="10" height="2" rx="0" fill="#56D7A6"/>
+<path d="M402.1 494.0V551.6" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="397.125" y="527.6" width="10" height="14.399999999999977" rx="0" fill="#56D7A6"/>
+<path d="M430.2 508.4V556.4" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="425.2083333333333" y="527.6" width="10" height="9.600000000000023" rx="0" fill="#FA8C86"/>
+<path d="M458.3 474.8V542.0" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="453.2916666666667" y="518.0" width="10" height="19.200000000000045" rx="0" fill="#56D7A6"/>
+<path d="M486.4 474.8V532.4" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="481.375" y="503.6" width="10" height="14.399999999999977" rx="0" fill="#56D7A6"/>
+<path d="M514.5 489.2V522.8" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="509.45833333333337" y="503.6" width="10" height="19.199999999999932" rx="0" fill="#FA8C86"/>
+<path d="M542.5 484.4V546.8" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="537.5416666666666" y="522.8" width="10" height="14.400000000000091" rx="0" fill="#FA8C86"/>
+<path d="M570.6 484.4V556.4" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="565.625" y="508.4" width="10" height="28.800000000000068" rx="0" fill="#56D7A6"/>
+<path d="M598.7 498.8V532.4" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="593.7083333333334" y="508.4" width="10" height="19.200000000000045" rx="0" fill="#FA8C86"/>
+<path d="M626.8 470.0V542.0" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="621.7916666666667" y="503.6" width="10" height="24.0" rx="0" fill="#56D7A6"/>
+<path d="M654.9 484.4V542.0" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="649.875" y="503.6" width="10" height="38.39999999999998" rx="0" fill="#FA8C86"/>
+<path d="M683.0 474.8V551.6" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="677.9583333333333" y="518.0" width="10" height="24.0" rx="0" fill="#56D7A6"/>
+<path d="M711.0 460.4V537.2" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="706.0416666666667" y="489.2" width="10" height="28.80000000000001" rx="0" fill="#56D7A6"/>
+<path d="M739.1 474.8V537.2" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="734.125" y="489.2" width="10" height="43.19999999999999" rx="0" fill="#FA8C86"/>
+<path d="M767.2 479.6V546.8" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="762.2083333333333" y="518.0" width="10" height="14.399999999999977" rx="0" fill="#56D7A6"/>
+<path d="M795.3 479.6V518.0" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="790.2916666666667" y="503.6" width="10" height="14.399999999999977" rx="0" fill="#56D7A6"/>
+<path d="M823.4 455.6V513.2" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="818.375" y="465.2" width="10" height="38.400000000000034" rx="0" fill="#56D7A6"/>
+<path d="M851.5 431.6V527.6" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="846.4583333333333" y="465.2" width="10" height="43.19999999999999" rx="0" fill="#FA8C86"/>
+<path d="M879.5 489.2V527.6" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="874.5416666666666" y="508.4" width="10" height="14.399999999999977" rx="0" fill="#FA8C86"/>
+<path d="M907.6 446.0V537.2" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="902.625" y="489.2" width="10" height="33.599999999999966" rx="0" fill="#56D7A6"/>
+<path d="M935.7 460.4V518.0" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="930.7083333333334" y="489.2" width="10" height="28.80000000000001" rx="0" fill="#FA8C86"/>
+<path d="M963.8 503.6V542.0" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="958.7916666666666" y="518.0" width="10" height="14.399999999999977" rx="0" fill="#FA8C86"/>
+<path d="M991.9 465.2V551.6" fill="none" stroke="#56D7A6" stroke-width="1" />
+<rect x="986.875" y="503.6" width="10" height="28.799999999999955" rx="0" fill="#56D7A6"/>
+<path d="M1020.0 479.6V530.5" fill="none" stroke="#FA8C86" stroke-width="1" />
+<rect x="1014.9583333333334" y="503.6" width="10" height="22.079999999999927" rx="0" fill="#FA8C86"/>
+<text x="360" y="588" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start" class="mono">17:01:49</text>
+<text x="1034" y="588" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="end" class="mono">17:03:49</text>
+<rect x="1115" y="267" width="420" height="168" rx="8" fill="#101E2D" stroke="#263D50"/>
+<text x="1130" y="291" fill="#EDF6FA" font-size="15" font-weight="680" text-anchor="start">CPU 排行</text>
+<text x="1522" y="291" fill="#A8BFD2" font-size="12" font-weight="500" text-anchor="end">近 5 秒</text>
+<text x="1128" y="317" fill="#68D6EF" font-size="11" font-weight="600" text-anchor="start" class="mono">01</text>
+<text x="1156" y="317" fill="#EDF6FA" font-size="12" font-weight="500" text-anchor="start">Code.exe</text>
+<text x="1521" y="317" fill="#EDF6FA" font-size="13" font-weight="620" text-anchor="end" class="mono">3.7%</text>
+<path d="M1129 323h392" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1128" y="338" fill="#68D6EF" font-size="11" font-weight="600" text-anchor="start" class="mono">02</text>
+<text x="1156" y="338" fill="#EDF6FA" font-size="12" font-weight="500" text-anchor="start">ChatGPT.exe</text>
+<text x="1521" y="338" fill="#EDF6FA" font-size="13" font-weight="620" text-anchor="end" class="mono">1.5%</text>
+<path d="M1129 344h392" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1128" y="359" fill="#68D6EF" font-size="11" font-weight="600" text-anchor="start" class="mono">03</text>
+<text x="1156" y="359" fill="#EDF6FA" font-size="12" font-weight="500" text-anchor="start">SearchIndexer.exe</text>
+<text x="1521" y="359" fill="#EDF6FA" font-size="13" font-weight="620" text-anchor="end" class="mono">0.8%</text>
+<path d="M1129 365h392" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1128" y="380" fill="#68D6EF" font-size="11" font-weight="600" text-anchor="start" class="mono">04</text>
+<text x="1156" y="380" fill="#EDF6FA" font-size="12" font-weight="500" text-anchor="start">SystemMarket.exe</text>
+<text x="1521" y="380" fill="#EDF6FA" font-size="13" font-weight="620" text-anchor="end" class="mono">0.2%</text>
+<path d="M1129 386h392" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1128" y="401" fill="#68D6EF" font-size="11" font-weight="600" text-anchor="start" class="mono">05</text>
+<text x="1156" y="401" fill="#EDF6FA" font-size="12" font-weight="500" text-anchor="start">Explorer.exe</text>
+<text x="1521" y="401" fill="#EDF6FA" font-size="13" font-weight="620" text-anchor="end" class="mono">0.1%</text>
+<rect x="1115" y="447" width="420" height="164" rx="8" fill="#101E2D" stroke="#263D50"/>
+<text x="1128" y="470" fill="#68D6EF" font-size="12" font-weight="650" text-anchor="start">关注  ·  近 5 分钟</text>
+<text x="1128" y="493" fill="#EDF6FA" font-size="18" font-weight="720" text-anchor="start">ChatGPT</text>
+<path d="M1325 500v87" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="1128" y="513" fill="#68D6EF" font-size="12" font-weight="650" text-anchor="start">CPU</text>
+<text x="1128" y="536" fill="#EDF6FA" font-size="21" font-weight="700" text-anchor="start" class="mono">3.2%</text>
+<path d="M1128 548h191 M1128 588h191 M1223 548v40" fill="none" stroke="#263D50" stroke-width="1" />
+<path d="M1132.5 575.4 L1136.6 577.0 L1140.8 579.6 L1145.0 576.8 L1149.1 573.7 L1153.3 577.7 L1157.4 584.0 L1161.6 583.6 L1165.7 579.0 L1169.9 578.9 L1174.0 582.0 L1178.2 580.0 L1182.4 560.2 L1186.5 559.5 L1190.7 578.9 L1194.8 581.8 L1199.0 579.0 L1203.1 578.5 L1207.3 583.2 L1211.4 584.7 L1215.6 579.0 L1219.8 574.1 L1223.9 576.3 L1228.1 579.5 M1248.8 583.6 L1253.0 564.6 L1257.2 577.9 L1261.3 567.2 L1265.5 578.7 L1269.6 573.3 L1273.8 573.9 L1277.9 580.3 L1282.1 583.0 L1286.2 579.8 L1290.4 578.9 L1294.6 582.9 L1298.7 583.5 L1302.9 577.3 L1307.0 559.4 L1311.2 576.3 L1315.3 580.0" fill="none" stroke="#68D6EF" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1331" y="513" fill="#A5C1F8" font-size="12" font-weight="650" text-anchor="start">私有驻留</text>
+<text x="1331" y="536" fill="#EDF6FA" font-size="21" font-weight="700" text-anchor="start" class="mono">642.7 MiB</text>
+<path d="M1331 548h191 M1331 588h191 M1426 548v40" fill="none" stroke="#263D50" stroke-width="1" />
+<path d="M1335.5 575.9 L1339.6 575.4 L1343.8 575.3 L1348.0 575.6 L1352.1 576.1 L1356.3 576.3 L1360.4 576.0 L1364.6 575.5 L1368.7 575.1 L1372.9 575.2 L1377.0 575.6 L1381.2 576.1 L1385.4 576.1 L1389.5 575.6 L1393.7 575.1 L1397.8 574.9 L1402.0 575.1 L1406.1 575.6 L1410.3 575.9 L1414.4 575.7 L1418.6 575.2 L1422.8 565.8 L1426.9 565.7 L1431.1 566.1 M1451.8 565.5 L1456.0 565.6 L1460.2 566.1 L1464.3 566.5 L1468.5 566.4 L1472.6 565.9 L1476.8 565.4 L1480.9 565.3 L1485.1 565.6 L1489.2 566.1 L1493.4 566.3 L1497.6 566.1 L1501.7 565.5 L1505.9 565.1 L1510.0 565.2 L1514.2 565.6 L1518.3 566.0" fill="none" stroke="#A5C1F8" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1128" y="603" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="start">5 个进程</text>
+<text x="1523" y="603" fill="#A8BFD2" font-size="11" font-weight="500" text-anchor="end" class="mono">17:03:49</text>
+<rect x="335" y="622" width="545" height="56" rx="7" fill="#101E2D" stroke="#263D50"/>
+<path d="M803 631v38" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="865" y="646" fill="#A8BFD2" font-size="12" font-weight="500" text-anchor="end" class="mono">19:05:03</text>
+<text x="350" y="645" fill="#FFCC82" font-size="12" font-weight="650" text-anchor="start">NVIDIA #1 主温度</text>
+<text x="554" y="646" fill="#EDF6FA" font-size="15" font-weight="700" text-anchor="end" class="mono">47.0 °C</text>
+<path d="M352.7 664.5 L357.3 665.2 L361.8 666.4 L366.3 665.1 L370.9 663.8 L375.4 665.5 L379.9 668.3 L384.5 668.1 L389.0 666.1 L393.5 666.0 L398.1 667.4 L402.6 666.5 L407.1 657.9 L411.7 657.6 L416.2 666.0 L420.7 667.3 L425.3 666.1 L429.8 665.9 L434.3 667.9 L438.9 668.6 L443.4 666.1 L447.9 663.9 L452.5 664.9 L457.0 666.3 M479.7 668.1 L484.2 659.8 L488.7 665.6 L493.3 660.9 L497.8 666.0 L502.3 663.6 L506.9 663.9 L511.4 666.7 L515.9 667.8 L520.5 666.4 L525.0 666.0 L529.5 667.8 L534.1 668.0 L538.6 665.3 L543.1 657.5 L547.7 664.9 L552.2 666.5" fill="none" stroke="#68D6EF" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M569 631v20" fill="none" stroke="#263D50" stroke-width="1" />
+<text x="584" y="645" fill="#FFCC82" font-size="12" font-weight="650" text-anchor="start">系统温区</text>
+<text x="788" y="646" fill="#EDF6FA" font-size="15" font-weight="700" text-anchor="end" class="mono">43.5 °C</text>
+<path d="M586.7 664.7 L591.3 664.5 L595.8 664.5 L600.3 664.6 L604.9 664.8 L609.4 664.9 L613.9 664.8 L618.5 664.5 L623.0 664.4 L627.5 664.4 L632.1 664.6 L636.6 664.8 L641.1 664.8 L645.7 664.6 L650.2 664.4 L654.7 664.3 L659.3 664.4 L663.8 664.6 L668.3 664.7 L672.9 664.7 L677.4 664.4 L681.9 660.3 L686.5 660.3 L691.0 660.5 M713.7 660.2 L718.2 660.3 L722.7 660.5 L727.3 660.6 L731.8 660.6 L736.3 660.4 L740.9 660.2 L745.4 660.1 L749.9 660.2 L754.5 660.5 L759.0 660.6 L763.5 660.4 L768.1 660.2 L772.6 660.0 L777.1 660.0 L781.7 660.2 L786.2 660.4" fill="none" stroke="#A5C1F8" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

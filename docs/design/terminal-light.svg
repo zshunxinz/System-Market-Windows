@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" role="img" aria-labelledby="title"><title id="title">System Market v0.10 · light terminal</title>
+<defs><linearGradient id="ambient" x2="100%" y2="100%"><stop stop-color="#E8EFF4"/><stop offset="1" stop-color="#DCE9F0"/></linearGradient></defs>
+<style>text{font-family:"Noto Sans CJK SC","Microsoft YaHei UI","Segoe UI",sans-serif}.mono{font-family:Consolas,"Liberation Mono",monospace;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="960" height="740" rx="0" fill="url(#ambient)"/>
+<rect x="80" y="55" width="810" height="650" rx="13" fill="#DCE9F0"/>
+<rect x="75" y="45" width="810" height="650" rx="11" fill="#E8EFF4" stroke="#C3D3DD"/>
+<rect x="76" y="46" width="808" height="32" rx="9" fill="#EDF4F8"/>
+<rect x="86" y="54" width="16" height="16" rx="4" fill="#D1E8F0" stroke="#C3D3DD"/>
+<path d="M90 67v-5" fill="none" stroke="#96B4C5" stroke-width="1.8" />
+<path d="M94 65v-5" fill="none" stroke="#76D9F2" stroke-width="1.8" />
+<path d="M98 63v-5" fill="none" stroke="#70E4BE" stroke-width="1.8" />
+<text x="107" y="66" fill="#446476" font-size="12" font-weight="500" text-anchor="start">System Market  /  资源速览</text>
+<text x="865" y="68" fill="#446476" font-size="17" font-weight="500" text-anchor="end">×</text>
+<text x="95" y="110" fill="#06657D" font-size="20" font-weight="740" text-anchor="start">SYSTEM MARKET  /  资源速览</text>
+<rect x="95" y="126" width="100" height="32" rx="5" fill="#D1E8F0" stroke="#C3D3DD"/>
+<text x="107" y="147" fill="#06657D" font-size="13" font-weight="650" text-anchor="start">系统速览</text>
+<rect x="202" y="126" width="100" height="32" rx="5" fill="#F7FAFC" stroke="#C3D3DD"/>
+<text x="214" y="147" fill="#172D3E" font-size="13" font-weight="500" text-anchor="start">关注应用</text>
+<rect x="309" y="126" width="96" height="32" rx="5" fill="#F7FAFC" stroke="#C3D3DD"/>
+<text x="321" y="147" fill="#172D3E" font-size="13" font-weight="500" text-anchor="start">完整终端</text>
+<rect x="95" y="170" width="245" height="46" rx="5" fill="#F7FAFC" stroke="#C3D3DD"/>
+<text x="107" y="197" fill="#446476" font-size="13" font-weight="650" text-anchor="start">CPU</text>
+<text x="326" y="199" fill="#172D3E" font-size="25" font-weight="750" text-anchor="end" class="mono">14.9%</text>
+<rect x="350" y="170" width="245" height="46" rx="5" fill="#F7FAFC" stroke="#C3D3DD"/>
+<text x="362" y="197" fill="#446476" font-size="13" font-weight="650" text-anchor="start">内存</text>
+<text x="581" y="199" fill="#172D3E" font-size="25" font-weight="750" text-anchor="end" class="mono">47.7%</text>
+<text x="865" y="196" fill="#446476" font-size="12" font-weight="500" text-anchor="end">标准采样</text>
+<text x="95" y="244" fill="#06657D" font-size="14" font-weight="650" text-anchor="start">CPU 排行  ·  近 5 秒</text>
+<text x="540" y="244" fill="#06657D" font-size="14" font-weight="650" text-anchor="start">关注应用</text>
+<text x="860" y="244" fill="#06657D" font-size="12" font-weight="600" text-anchor="end">查找应用</text>
+<rect x="95" y="254" width="420" height="144" rx="5" fill="#F7FAFC" stroke="#C3D3DD"/>
+<rect x="96" y="255" width="418" height="24" rx="4" fill="#D1E8F0"/>
+<text x="107" y="271" fill="#06657D" font-size="12" font-weight="650" text-anchor="start">进程</text>
+<text x="502" y="271" fill="#06657D" font-size="12" font-weight="650" text-anchor="end">CPU</text>
+<text x="108" y="295" fill="#172D3E" font-size="12" font-weight="520" text-anchor="start">ChatGPT.exe</text>
+<text x="502" y="295" fill="#172D3E" font-size="12" font-weight="620" text-anchor="end" class="mono">1.5%</text>
+<rect x="96" y="302" width="418" height="22" rx="0" fill="#EDF4F8"/>
+<text x="108" y="317" fill="#172D3E" font-size="12" font-weight="520" text-anchor="start">SystemMarket.exe</text>
+<text x="502" y="317" fill="#172D3E" font-size="12" font-weight="620" text-anchor="end" class="mono">1.2%</text>
+<text x="108" y="339" fill="#172D3E" font-size="12" font-weight="520" text-anchor="start">ChatGPT.exe</text>
+<text x="502" y="339" fill="#172D3E" font-size="12" font-weight="620" text-anchor="end" class="mono">0.8%</text>
+<rect x="96" y="346" width="418" height="22" rx="0" fill="#EDF4F8"/>
+<text x="108" y="361" fill="#172D3E" font-size="12" font-weight="520" text-anchor="start">Weixin.exe</text>
+<text x="502" y="361" fill="#172D3E" font-size="12" font-weight="620" text-anchor="end" class="mono">0.6%</text>
+<text x="108" y="383" fill="#172D3E" font-size="12" font-weight="520" text-anchor="start">Explorer.exe</text>
+<text x="502" y="383" fill="#172D3E" font-size="12" font-weight="620" text-anchor="end" class="mono">0.4%</text>
+<rect x="534" y="254" width="331" height="126" rx="7" fill="#F7FAFC" stroke="#C3D3DD"/>
+<text x="549" y="283" fill="#172D3E" font-size="16" font-weight="730" text-anchor="start">ChatGPT</text>
+<text x="850" y="280" fill="#06657D" font-size="11" font-weight="600" text-anchor="end">◆ 桌面</text>
+<path d="M549 296h301" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<text x="549" y="318" fill="#446476" font-size="13" font-weight="600" text-anchor="start">CPU</text>
+<text x="665" y="318" fill="#06657D" font-size="16" font-weight="720" text-anchor="end" class="mono">8.7%</text>
+<text x="549" y="346" fill="#446476" font-size="13" font-weight="600" text-anchor="start">私有驻留</text>
+<text x="848" y="346" fill="#172D3E" font-size="16" font-weight="710" text-anchor="end" class="mono">640.7 MiB</text>
+<text x="95" y="414" fill="#06657D" font-size="14" font-weight="650" text-anchor="start">CPU 趋势  ·  最近 5 分钟</text>
+<rect x="733" y="390" width="132" height="32" rx="5" fill="#F7FAFC" stroke="#C3D3DD"/>
+<text x="745" y="411" fill="#172D3E" font-size="13" font-weight="500" text-anchor="start">近 5 分钟最高</text>
+<rect x="95" y="427" width="770" height="182" rx="6" fill="#F7FAFC" stroke="#C3D3DD"/>
+<path d="M110 444.0h703" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M110.0 444v143" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M110 479.75h703" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M285.75 444v143" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M110 515.5h703" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M461.5 444v143" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M110 551.25h703" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M637.25 444v143" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M110 587.0h703" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M813.0 444v143" fill="none" stroke="#C3D3DD" stroke-width="1" />
+<path d="M119.4 541.0 L135.0 546.5 L150.6 556.3 L166.2 545.9 L181.9 534.4 L197.5 549.1 L213.1 572.4 L228.7 571.0 L244.4 554.1 L260.0 553.7 L275.6 565.1 L291.2 557.5 L306.8 484.9 L322.5 482.4 L338.1 553.6 L353.7 564.2 L369.3 554.0 L385.0 552.1 L400.6 569.2 L416.2 575.0 L431.8 554.0 L447.4 536.0 L463.1 544.2 L478.7 555.9 L494.3 547.4 L509.9 538.9 L525.6 555.2 L541.2 576.3 L556.8 570.8 L572.4 501.1 L588.0 550.0 L603.7 510.6 L619.3 553.0 L634.9 533.2 L650.5 535.3 L666.2 558.9 L681.8 568.7 L697.4 556.8 L713.0 553.7 L728.6 568.3 L744.3 570.4 L759.9 547.8 L775.5 482.1 L791.1 544.0 L806.8 557.7" fill="none" stroke="#06657D" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="822" y="454" fill="#446476" font-size="11" font-weight="500" text-anchor="start" class="mono">50%</text>
+<text x="822" y="587" fill="#446476" font-size="11" font-weight="500" text-anchor="start" class="mono">0%</text>
+<text x="95" y="637" fill="#446476" font-size="13" font-weight="500" text-anchor="start">最近 5 分钟 · 悬停看高点，点击固定。</text>
+</svg>
